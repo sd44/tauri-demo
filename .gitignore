@@ -10,7 +10,16 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+dist-tsnode
 *.local
+*.tsbuildinfo
+
+# Generated
+/src/routeTree.gen.ts
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
 
 # Editor directories and files
 .vscode/*
